@@ -1,0 +1,10 @@
+{
+	"DocsSites": false,
+	"ShortCutSites": false,
+	"DownloadSites": false,
+	"VideoSites": false,
+	"MightBeInteresting": true,
+	"MightBePhishing": true,
+	"IndexOf": true,
+	"OtherSites": true
+}
